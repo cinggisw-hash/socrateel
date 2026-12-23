@@ -1,0 +1,11 @@
+# generated retrieval index (rebuilds automatically on first run)
+index.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# secrets
+.env
